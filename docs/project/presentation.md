@@ -47,19 +47,88 @@ Fill in the dots with your own results. If you cannot write this sentence, the a
 
 Every slide title is a full sentence with the slide's conclusion, so that reading only the titles tells the whole story. "Salary by department" is a label; "Engineering earns 18% more than Sales at the same job level" is a message.
 
-### A structure that works
+## Building the presentation
 
-| # | Slide | Content | Time |
+### Five steps, from notebook to slides
+
+Build the presentation from the top of the pyramid down, not from your first chart up.
+
+1. **Write the key message** (one sentence, with a number and an action). The whole team agrees on it before anyone opens the slides.
+2. **Pick three arguments** that make a manager believe it. Each one is a sentence that could be a slide title. If two arguments say the same thing, merge them and find a third.
+3. **Choose one piece of evidence per argument:** the clearest chart or number from your notebook. Remake the chart for the slide (big labels, business units, the important bar highlighted) instead of pasting the notebook version.
+4. **Draft the titles only.** Write the 10 slide titles in order and read them out loud: if they tell the story without the slides, the structure works. Only then fill in the slides.
+5. **Rehearse with a timer**, at least twice, with the real speaker changes. Cut whatever pushes you past 9:30.
+
+### Suggested order, slide by slide
+
+| # | Slide | What it does | Time |
 |:--:|---|---|:--:|
-| 1 | Title | Team, case, and the key message | 0:30 |
+| 1 | Title | Team, case, and the key message as subtitle | 0:20 |
 | 2 | The answer | Key message and the three arguments in one view | 1:00 |
-| 3 | The question | The decision, who takes it, and what is at stake (money, people, risk) | 1:00 |
-| 4–6 | Arguments 1 to 3 | One argument per slide: an action title and one clear chart or number | 1:30 each |
-| 7 | How much to trust it | The chosen model against the others, with its error or cost in business units | 1:00 |
-| 8 | Recommendations | Three actions: what, who, and the expected impact | 1:30 |
-| 9 | Limitations and next steps | What the analysis cannot say and what you would do next | 0:30 |
-| 10 | Closing | The key message again | 0:30 |
-| — | Appendix | Backup slides for questions: data cleaning, metrics, extra charts | — |
+| 3 | The question | The decision, who takes it, and what is at stake | 0:40 |
+| 4 | Argument 1 | The strongest driver, with one chart | 1:30 |
+| 5 | Argument 2 | The second finding, with one chart or number | 1:30 |
+| 6 | Argument 3 | The finding that leads to action, with one chart or number | 1:30 |
+| 7 | How much to trust it | The chosen model against the others, in business units | 1:00 |
+| 8 | Recommendations | Three actions: what, who, and expected impact | 1:30 |
+| 9 | Limitations and next steps | What the analysis cannot say and what comes next | 0:40 |
+| 10 | Closing | The key message again, and the one decision you ask for | 0:20 |
+| — | Appendix | Backup for questions: cleaning summary, metrics table, extra charts | — |
+
+The total is 10:00. Aim for 9:30 in rehearsal: the real thing always runs longer.
+
+Order the three arguments from **strongest to most actionable**: start with the finding that best explains the result (it earns the audience's trust), and end with the one that leads straight into your recommendations.
+
+### What goes on each slide
+
+=== "Case A · TalentCo"
+
+    1. **Title.** "What drives salary at TalentCo" plus your key message as the subtitle.
+    2. **The answer.** *"At the same job level and experience, [department/region] earns USD … less; aligning those salaries costs USD … a year."* Under it, the three arguments as three short lines.
+    3. **The question.** The people team suspects pay is inconsistent. The decision: whether to review the salary bands, and where to start. What is at stake: fairness, turnover, budget.
+    4. **Argument 1 · the base is coherent.** Job level and experience explain most of the salary (one chart: salary by job level, or the model's main coefficients in USD).
+    5. **Argument 2 · the gap.** The difference the model finds *at the same profile* (department, region, education, or gender), in USD per year.
+    6. **Argument 3 · who is affected.** How many employees are paid well below what their profile predicts, and where they are.
+    7. **How much to trust it.** The model's typical error in USD (your chosen metric, MAE or RMSE) against the baseline and the second model, with cross-validation.
+    8. **Recommendations.** For example: review the bands in [department]; check the [n] employees most below their expected pay; link part of raises to performance. Each with who does it and its cost.
+    9. **Limitations.** Associations, not causes; no market salary data; variables you do not have (for example, tenure in the role).
+    10. **Closing.** The key message again, and the decision you ask for.
+
+=== "Case B · FinTrust Bank"
+
+    1. **Title.** "Who will repay? A risk model for FinTrust" plus your key message as the subtitle.
+    2. **The answer.** *"Rejecting applicants with a predicted risk above …% catches … of every 10 defaulters and cuts losses by about USD … per 1,000 loans."* Under it, the three arguments.
+    3. **The question.** Defaults are rising. The decision: which applications to approve, reject, or send to manual review. What is at stake: money lost on defaults against good clients turned away.
+    4. **Argument 1 · the strongest signal.** The variable that best separates payers from defaulters (for example, late payments or credit score), with the default rate by group.
+    5. **Argument 2 · the second signal.** Another driver (employment, collateral…), again as a default rate the committee can read.
+    6. **Argument 3 · the threshold.** The cost of each type of error and the threshold that minimizes it, against approving everyone and the default 0.5.
+    7. **How much to trust it.** AUC, recall, and precision of the chosen model against the second model and the baseline, translated: "of 10 defaulters we catch …; of 10 rejected clients, … would have paid".
+    8. **Recommendations.** For example: use the model as a first filter; send the middle band to manual review; ask for collateral when risk is high. Each with who does it and its effect on losses and approvals.
+    9. **Limitations.** Assumed costs, missing recovery data, applicants without a credit history.
+    10. **Closing.** The key message again, and the decision you ask for.
+
+=== "Own case"
+
+    Use the same ten slides. Slide 3 states who takes the decision in your organization; slides 4 to 6 are your three strongest findings; slide 7 translates your model's metric into what that decision maker cares about (money, time, people, or risk).
+
+### Who presents what
+
+Every member speaks. Split by blocks, not slide by slide, so each person tells one coherent part and the changes stay few.
+
+| Team | Speaker 1 | Speaker 2 | Speaker 3 | Speaker 4 |
+|---|---|---|---|---|
+| 2 members | Slides 1–5 | Slides 6–10 | — | — |
+| 3 members | Slides 1–3 | Slides 4–6 | Slides 7–10 | — |
+| 4 members | Slides 1–3 | Slides 4–5 | Slides 6–7 | Slides 8–10 |
+
+Hand over with a sentence that links the parts, for example: *"So the base of the pay structure is coherent. But not everything is explained by level: Ana will show you where the gap is."* Everyone should be able to answer questions about any slide, not only their own.
+
+### The days that are left
+
+- **Sunday, November 29:** key message and the ten titles, agreed by the whole team.
+- **Monday, November 30:** slides with their charts, and a first timed rehearsal.
+- **Tuesday, December 1:** second rehearsal with the speaker changes, cut what does not fit, prepare the appendix with the questions you expect, and send the PDF and the notebook by 23:59, as described in the [project brief](project.md#submission).
+- **Before you present:** one last run-through with the timer.
 
 ## What we expect
 

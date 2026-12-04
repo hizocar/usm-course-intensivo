@@ -4,7 +4,8 @@ Final grades and the grades of the weekly advances, on USM's 0–100 scale (55 i
 
 **Course grade** = 0.3 × average of the four advances + 0.7 × final project. **Final project** = 0.85 × notebook (the four criteria of the [project rubric](project.md#rubric), rescaled to 100%) + 0.15 × presentation (the [presentation rubric](presentation.md#rubric)). When there was no question round after a presentation, the *Questions* criterion was not assessed and its weight is shared among the other criteria.
 
-If your team is missing, a member is missing, or something looks wrong, write to hizocar@gmail.com.
+!!! question "Is something missing?"
+    If a grade, a submission, or a team member is missing, or you think a grade is wrong, tell us in the **[“¿Te falta algo?” form](https://script.google.com/macros/s/AKfycby3AdVFXsXJICNyJQotjrw8HXkDZ0YUYaY3GnEVEJyBOXpTJ3wBlaH56JVeW3hJa1_I/exec){ target="_blank" }** before **Thursday, December 10, 23:59**. It asks for your team name, your full name, your course, and your campus (Casa Central or Vitacura).
 
 | Grade | | Meaning |
 |:--:|:--:|---|

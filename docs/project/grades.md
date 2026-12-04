@@ -16,6 +16,33 @@ Final grades and the grades of the weekly advances, on USM's 0–100 scale (55 i
 
 Late submissions lose 15 points per day for up to three days; after that the advance gets a 0.
 
+## Teams
+
+Every team and its members. If your name is missing or is in the wrong team, tell us in the form above.
+
+**Casa Central**
+
+| Team | Case | Members |
+|---|---|---|
+| Ana y Cléo | A · TalentCo | Ana Elena Marín Abarca · Cléo Alexandra Dendievel |
+| búsqueda inusual | A · TalentCo | Allan Nicolás Albornoz Delgado · Richar Jesús Tapia Gonzales · Tomás Andrés Díaz Cortés |
+| Cuando pagan | A · TalentCo | Sergio Mora · Diego Miranda Soto · Benjamín Paredes Aravena |
+| Grupito | A · TalentCo | Pía Escobar · Kiara Forne · Cristóbal López · Paulette Inostroza |
+| Ignachelo | B · FinTrust Bank | Ignacio Antonio Cortés Nieto · Marcelo Andrés Fuentes Peñafiel |
+| JC & PF | A · TalentCo | Pablo Flores · Javier Castillo |
+| Los Alemanes | A · TalentCo | Savio Pascual Fernández · Tim Schmidt · Thore Bredemeyer |
+
+**Vitacura**
+
+| Team | Case | Members |
+|---|---|---|
+| FinTrust Bank Vicente Célia | B · FinTrust Bank | Célia Jacqueline · Vicente Moreno A. · Esteban Alonso Contreras Rivera |
+| Maestros Consultores | B · FinTrust Bank | Andrés Icarán · Arantxa Gómez · Joaquín Pardo |
+| Mafilia | A · TalentCo | Cristóbal Osorio · Tomás Riquelme · Sebastián Arias · Catalina Zúñiga |
+| PJMC | B · FinTrust Bank | Patricio Carrasco · Javiera Luna · Matías Rivera · Catalina Contreras |
+| The Boys | B · FinTrust Bank | Cristóbal Alberto Cavada Tapia · Ricardo Adolfo San Martín Gallardo |
+| zipzip | A · TalentCo | Yair Eleazar Lamas Sánchez · Renato Ignacio Medina Núñez |
+
 ## Casa Central
 
 ### Ana y Cléo

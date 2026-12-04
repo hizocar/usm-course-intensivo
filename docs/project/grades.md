@@ -37,7 +37,7 @@ Every team and its members. If your name is missing or is in the wrong team, tel
 | Team | Case | Members |
 |---|---|---|
 | FinTrust Bank Vicente Célia | B · FinTrust Bank | Célia Jacqueline · Vicente Moreno A. · Esteban Alonso Contreras Rivera |
-| Maestros Consultores | B · FinTrust Bank | Andrés Icarán · Arantxa Gómez · Joaquín Pardo |
+| Maestros Consultores | B · FinTrust Bank | Andrés Icarán · Arantxa Gómez · Joaquín Pardo · José Nadeau |
 | Mafilia | A · TalentCo | Cristóbal Osorio · Tomás Riquelme · Sebastián Arias · Catalina Zúñiga |
 | PJMC | B · FinTrust Bank | Patricio Carrasco · Javiera Luna · Matías Rivera · Catalina Contreras |
 | The Boys | B · FinTrust Bank | Cristóbal Alberto Cavada Tapia · Ricardo Adolfo San Martín Gallardo |

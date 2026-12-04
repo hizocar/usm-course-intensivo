@@ -272,9 +272,9 @@ Every team and its members. If your name is missing or is in the wrong team, tel
 <div class="hz-adv">
 <div class="hz-team-head"><span class="hz-team-name">Final project · Course grade</span><span class="hz-team-meta">submitted on time</span><button type="button" class="hz-reveal">Reveal</button></div>
 <div class="hz-revealed" hidden>
-<p class="hz-grade"><strong>Pending</strong></p>
-<p>Course grade = 0.3 × advances average (pending: Advance 1 pending, Advance 2 0, Advance 3 100, Advance 4 95) + 0.7 × final project (89.3) · Final project = 0.85 × notebook (91.1) + 0.15 × presentation (79.0) = 89.3. The four notebook criteria weigh 15/25/30/15, which add up to 85%, so they are rescaled to 100%: notebook = (15 × 93 + 25 × 86 + 30 × 96 + 15 × 88) / 85 = 91.1.</p>
-<p>Advance 1 is still pending, because the team registered late (November 8). Write to hizocar@gmail.com to settle it; the course grade will be posted once it is settled.</p>
+<p class="hz-grade"><strong>77.1</strong> 🟡</p>
+<p>Course grade = 0.3 × advances average (48.75: Advance 1 0, Advance 2 0, Advance 3 100, Advance 4 95) + 0.7 × final project (89.3) = 77.1 · Final project = 0.85 × notebook (91.1) + 0.15 × presentation (79.0) = 89.3. The four notebook criteria weigh 15/25/30/15, which add up to 85%, so they are rescaled to 100%: notebook = (15 × 93 + 25 × 86 + 30 × 96 + 15 × 88) / 85 = 91.1.</p>
+<p>Advance 1 counts as 0: the team registered late (November 8) and Advance 1 was not submitted. Advance 2 is also 0 (not submitted).</p>
 <p class="hz-tips-title">Notebook · 91.1</p>
 <ul class="hz-checks"><li><span class="hz-mark">✅</span><span><strong>Python and reproducibility · 15% · 93.</strong> Cells run 1–12 in order with no errors, the data is read from the course URL with an <code>assert</code> on the expected columns, sections are numbered 1–9, and every output has a text cell. Deductions: many statements packed on one line with <code>;</code> (cells 17, 19, 21), and an audit table of 48 rows, about 30 of them zeros.</span></li><li><span class="hz-mark">✅</span><span><strong>Cleaning and exploratory analysis · 25% · 86.</strong> A clear issue → decision → rows log: 60 duplicates, 3,498 + 3,659 labels unified, 800 rate formats fixed, out-of-range values set to missing, imputation inside the pipeline, and four charts on the training set with numeric conclusions. Deductions: incomes of 9,999,999 and 8,888,888 are placeholder codes, not real incomes, and are kept (as is age 120), and 339 <code>loan_purpose</code> values (3.4%) are left unknown.</span></li><li><span class="hz-mark">✅</span><span><strong>Modeling and evaluation · 30% · 96.</strong> Logistic regression and a random forest in pipelines, a stratified split and no leakage; model and threshold chosen on out-of-fold probabilities before touching the test set (cost 5,053 vs 5,079 under 5 × FN + FP). On test: AUC 0.7299 vs 0.7173, recall 90.97% at threshold 0.20, compared with 0.5, with the naive policies and with a 1:1–10:1 cost sensitivity. Deductions: the forest is not tuned, and the margin between models is tiny (you say so).</span></li><li><span class="hz-mark">✅</span><span><strong>Interpretation and recommendations · 15% · 88.</strong> Permutation importance (credit score, income, late payments), direction shown with observed rates (40.6% vs 18.4% across score quartiles), three recommendations with an owner and thorough limitations. Deductions: the largest logistic effects (unemployed +0.996, collateral −0.681) are not interpreted, the −57% compares only with “approve everyone” (against “reject everyone” the saving is about 15%), and nothing is in money.</span></li></ul>
 <p class="hz-tips-title">Presentation · 79.0</p>
@@ -306,8 +306,8 @@ Every team and its members. If your name is missing or is in the wrong team, tel
 <div class="hz-team-note">Nothing received in the mailbox, and the three-day late window closed on Friday, November 13.</div>
 </div>
 <div class="hz-adv">
-<div class="hz-team-head"><span class="hz-team-name">Advance 1 · Team, data, and question</span><span class="hz-team-meta">registered on November 8, after the deadline</span></div>
-<div class="hz-team-note">Advance 1 pending: write to hizocar@gmail.com to agree how your team catches up.</div>
+<div class="hz-team-head"><span class="hz-team-name">Advance 1 · Team, data, and question</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">The team registered on November 8, after the deadline, and Advance 1 was not submitted. Grade: 0.</div>
 </div>
 </div>
 

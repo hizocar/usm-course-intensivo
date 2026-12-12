@@ -37,6 +37,7 @@ Every team and its members. If your name is missing or is in the wrong team, tel
 | Team | Case | Members |
 |---|---|---|
 | FinTrust Bank Vicente Célia | B · FinTrust Bank | Célia Jacqueline · Vicente Moreno A. · Esteban Alonso Contreras Rivera |
+| Luciano Cruces | B · FinTrust Bank | Luciano Cruces Vargas (individual) |
 | Maestros Consultores | B · FinTrust Bank | Andrés Icarán · Arantxa Gómez · Joaquín Pardo · José Nadeau |
 | Mafilia | A · TalentCo | Cristóbal Osorio · Tomás Riquelme · Sebastián Arias · Catalina Zúñiga |
 | PJMC | B · FinTrust Bank | Patricio Carrasco · Javiera Luna · Matías Rivera · Catalina Contreras |
@@ -476,6 +477,41 @@ Every team and its members. If your name is missing or is in the wrong team, tel
 <p class="hz-tips-title">How to improve</p>
 <ul class="hz-tips"><li>For Advance 2, also look for inconsistent labels (<code>full_time</code> vs <code>Full Time</code>, <code>Auto</code>/<code>car</code>) and impossible values (credit scores outside 300–850).</li><li>Before submitting, run <em>Restart session and run all</em>: several cells have no run recorded.</li></ul>
 </div>
+</div>
+</div>
+
+### Luciano Cruces
+
+<div class="hz-team">
+<p class="hz-team-case">Case B · FinTrust Bank</p>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Final project · Course grade</span><span class="hz-team-meta">sent by email on December 7 · not presented</span><button type="button" class="hz-reveal">Reveal</button></div>
+<div class="hz-revealed" hidden>
+<p class="hz-grade"><strong>55.4</strong> 🟡</p>
+<p>Course grade = 0.3 × advances average (0: no advance was submitted) + 0.7 × final project (79.2) = 55.4 · Final project = 0.85 × notebook (93.2) + 0.15 × presentation (0) = 79.2. The four notebook criteria weigh 15/25/30/15, which add up to 85%, so they are rescaled to 100%: notebook = (15 × 92 + 25 × 95 + 30 × 94 + 15 × 90) / 85 = 93.2.</p>
+<p class="hz-tips-title">Presentation · 0</p>
+<p>There was no presentation, so the presentation (15% of the final project) counts as 0.</p>
+<p class="hz-tips-title">Notebook · 93.2</p>
+<ul class="hz-checks"><li><span class="hz-mark">✅</span><span><strong>Python and reproducibility · 15% · 92.</strong> One clean top-to-bottom run with no errors, data read from the course URL with a fixed seed, sections numbered 1–9 and a text cell after every result. Deductions: there is no title cell with your name, course and case, and the cell counts are blank except one cell re-run on its own.</span></li><li><span class="hz-mark">✅</span><span><strong>Cleaning and exploratory analysis · 25% · 95.</strong> A full audit before changing anything, then every fix counted in code: 60 duplicates, 800 <code>%</code> rates, employment labels 19 → 4 and purpose 21 → 5, impossible ages, incomes, scores and tenures set to missing, and a cleaning table built from the log. Missingness is tested against default before imputing, medians come from training only, and six charts each have a sentence with numbers (score 41% → 14%, late payments 22% → 62%, unemployed 44%). Minor: everything is one variable at a time.</span></li><li><span class="hz-mark">✅</span><span><strong>Modeling and evaluation · 30% · 94.</strong> Logistic regression, a tree and a random forest on the same stratified 80/20 split, scaling inside the pipeline, tree and forest tuned by 5-fold CV, and each threshold chosen on out-of-fold training probabilities with a cost per loan in USD. On test: logistic regression at 0.27 catches 391 of 565 defaulters (AUC 0.740, cost −37.7%), with a 30/50/70% sensitivity and a bootstrap showing the gap with the forest includes zero. Gaps: no “reject everyone” baseline, and the tree's overfitting (0.752 train vs 0.690 test) is not discussed.</span></li><li><span class="hz-mark">✅</span><span><strong>Interpretation and recommendations · 15% · 90.</strong> Odds in business units (+50 score ×0.73, one more late payment ×1.63, collateral ×0.50, unemployed ×2.73), forest importances that agree, a check without age and region (AUC 0.740 → 0.729), three recommendations with a pilot and owners, and five limitations. Deductions: the 0.27 threshold and the 38% saving come from the model that still uses age and region, collateral is read as causal, and recommendations 2–3 give no count of affected applicants or savings.</span></li></ul>
+<p class="hz-tips-title">How to improve</p>
+<ul class="hz-tips"><li>Add a “reject everyone” row next to “approve everyone”: if it costs about 5.0 M, your real gain over the best naive policy is below 38%, and saying so makes the recommendation more credible.</li><li>Make the age and region decision consistent: rerun the threshold search and the test table with the model without them (AUC 0.729) and report its cost and savings.</li><li>Quantify recommendations 2 and 3: how many applicants fall near 0.27, how many trigger each alert rule, and what share of defaults they catch.</li><li>Add a title cell with your name, course, case and date, and do one last <em>Restart session and run all</em>.</li></ul>
+</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 4 · The right metric</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 3 · Ready to model</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 2 · Cleaning and exploratory analysis</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 1 · Team, data, and question</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
 </div>
 </div>
 

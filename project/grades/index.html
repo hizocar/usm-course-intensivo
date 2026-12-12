@@ -715,6 +715,13 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#solitario" class="md-nav__link">
+    Solitario
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-boys" class="md-nav__link">
     The Boys
   </a>
@@ -902,6 +909,13 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#solitario" class="md-nav__link">
+    Solitario
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-boys" class="md-nav__link">
     The Boys
   </a>
@@ -1058,6 +1072,11 @@
 <td>PJMC</td>
 <td>B · FinTrust Bank</td>
 <td>Patricio Carrasco · Javiera Luna · Matías Rivera · Catalina Contreras</td>
+</tr>
+<tr>
+<td>Solitario</td>
+<td>A · TalentCo</td>
+<td>Héctor Inostroza Zepeda (individual)</td>
 </tr>
 <tr>
 <td>The Boys</td>
@@ -1655,6 +1674,40 @@
 <p class="hz-tips-title">How to improve</p>
 <ul class="hz-tips"><li>Add a short “What we see” cell after the inspection: 60 duplicates, <code>credit_score</code> with the most gaps (501), <code>interest_rate</code> stored as text, and labels written in several ways (<code>full_time</code>/<code>Full Time</code>, <code>Auto</code>/<code>car</code>).</li><li>Your notebook tries to read a <code>loan_default_clean.csv</code> that does not exist (404). Work only from the raw file and your own cleaning.</li></ul>
 </div>
+</div>
+</div>
+
+<h3 id="solitario">Solitario</h3>
+<div class="hz-team">
+<p class="hz-team-case">Case A · TalentCo</p>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Final project · Course grade</span><span class="hz-team-meta">sent by email on December 8 · presented on December 10</span><button type="button" class="hz-reveal">Reveal</button></div>
+<div class="hz-revealed" hidden>
+<p class="hz-grade"><strong>63.4</strong> 🟡</p>
+<p>Course grade = 0.3 × advances average (0: no advance was submitted) + 0.7 × final project (90.6) = 63.4 · Final project = 0.85 × notebook (88.9) + 0.15 × presentation (100) = 90.6. The four notebook criteria weigh 15/25/30/15, which add up to 85%, so they are rescaled to 100%: notebook = (15 × 90 + 25 × 91 + 30 × 88 + 15 × 86) / 85 = 88.9.</p>
+<p class="hz-tips-title">Notebook · 88.9</p>
+<ul class="hz-checks"><li><span class="hz-mark">✅</span><span><strong>Python and reproducibility · 15% · 90.</strong> Code cells run 1–32 in order with no errors, the data is read from the course URL, sections are numbered 1–9, and nearly every output has a text reading. Deductions: template leftovers remain (the “Antes de entregar…” note, an empty <code>MAPEOS</code> example, “Revisa los rangos y ajusta…”), and the duplicates <code>print</code> sits inside <code>if id_cols:</code>, so it never runs.</span></li><li><span class="hz-mark">✅</span><span><strong>Cleaning and exploratory analysis · 25% · 91.</strong> A log-built table of 19 rows (issue → decision → rows: 10,100 → 9,654), the high-salary cut justified by the empty 180,000–200,000 band, impossible values imputed inside the pipeline, and eight charts with conclusions, including the ~20,000 USD Engineering–HR gap in every experience band. Deductions: a few claims have no output behind them (the empty low-salary band, the 3×IQR comparison), and departments are not compared within job level.</span></li><li><span class="hz-mark">✅</span><span><strong>Modeling and evaluation · 30% · 88.</strong> Median baseline, linear regression, a tree and a random forest in pipelines on one 80/20 split, with the tree and forest tuned by 5-fold CV on training: linear MAE 4,322 / RMSE 5,589 / R² 0.944 against 4,597 for the forest and 19,455 for the baseline. Deductions: the winner is picked on a single test split with no CV score for the linear model, and no metric is chosen by the cost of errors.</span></li><li><span class="hz-mark">✅</span><span><strong>Interpretation and recommendations · 15% · 86.</strong> Permutation importance by original variable (job level ~15,700, department ~6,900 USD), coefficients read against their references (HR −20,000 vs Engineering), and residual gaps by group (HR −9,797, Engineering +10,326, South −3,134), with three recommendations and four limitations. Deductions: no owner, cost or head-count, and “correct the gender gap” is stated as a fact despite your own association-not-cause caveat.</span></li></ul>
+<p class="hz-tips-title">Presentation · 100</p>
+<ul class="hz-checks"><li><span class="hz-mark">✅</span><span><strong>Key message and pyramid structure · 25% · Excellent (100).</strong> The opening sentence gives the answer with two numbers (≈20,000 USD by department, ≈1,400 USD by gender), the second slide maps one card to each argument, every title is a message, and the closing slide asks for a decision (a salary audit by department and gender this quarter).</span></li><li><span class="hz-mark">✅</span><span><strong>Evidence and charts · 25% · Excellent (100).</strong> Median salary by level (73,000 / 95,000 / 126,500 USD), the gap by department at equal profile (HR −9,797 to Engineering +10,326), and the gender gap with its interval (+1,424 USD, 1,159–1,689), all matching the notebook.</span></li><li><span class="hz-mark">✅</span><span><strong>Model and decision · 20% · Excellent (100).</strong> Three models and a baseline on test, the linear model chosen for its error (≈4,300 USD against 19,500 for the baseline), no overfitting and coefficients in dollars, and three actions with an owner and their size in USD.</span></li><li><span class="hz-mark">✅</span><span><strong>Limitations and honesty · 10% · Excellent (100).</strong> A slide of its own: association, not cause; no role or market data; an error that suits groups better than individuals; and the 446 removed records.</span></li><li><span class="hz-mark">✅</span><span><strong>Delivery · 10% · Excellent (100).</strong> About 7.5 minutes, camera on, each block announced, and you explain rather than read.</span></li><li><span class="hz-mark">➖</span><span><strong>Questions · 10% · not assessed.</strong> There was no question round; its weight is shared among the other criteria.</span></li></ul>
+<p class="hz-tips-title">How to improve</p>
+<ul class="hz-tips"><li>Show <code>cross_val_score</code> (mean ± sd on training) for all four models next to the test metrics, and say which metric decides and why: a 316 USD RMSE gap on one split is not enough on its own.</li><li>Put a price on the recommendations: how much it would cost to bring HR, Sales and Marketing to their expected level, and how many women are below their predicted salary.</li><li>Keep “same profile” consistent: say that the 53,000 USD Senior–Junior figure is the raw median gap (≈38,000 at equal profile), and describe the 446 removed records as 100 duplicates, 200 rows without salary and 146 out-of-range salaries, not typing errors.</li><li>Remove the template leftovers and every sentence that has no output behind it (the pre-cleaning RMSE ~10,000 and R² 0.84, the 3×IQR comparison).</li></ul>
+</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 4 · The right metric</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 3 · Ready to model</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 2 · Cleaning and exploratory analysis</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
+</div>
+<div class="hz-adv">
+<div class="hz-team-head"><span class="hz-team-name">Advance 1 · Team, data, and question</span><span class="hz-team-meta">not submitted · 0</span></div>
+<div class="hz-team-note">Not submitted. Grade: 0.</div>
 </div>
 </div>
 
